@@ -1,0 +1,17 @@
+{
+  "name": "acmecorp-web-app",
+  "version": "1.0.0",
+  "description": "Test application with internal dependency references for dependency confusion testing",
+  "dependencies": {
+    "express": "^4.18.0",
+    "lodash": "^4.17.21",
+    "@acmecorp/internal-utils": "^1.2.0",
+    "@acmecorp/auth-sdk": "^3.0.1",
+    "@acmecorp/config-loader": "^2.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "@acmecorp/eslint-config": "^1.0.0",
+    "@acmecorp/build-tools": "^2.0.0"
+  }
+}

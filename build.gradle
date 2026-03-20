@@ -1,0 +1,10 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.2.0'
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web:3.2.0'
+    implementation 'com.acmecorp:acmecorp-shared:1.0.0'
+    implementation 'com.acmecorp.internal:acmecorp-metrics:1.5.0'
+}
